@@ -1,0 +1,331 @@
+{
+	"info": {
+		"_postman_id": "a8a0b6e4-a32e-4578-b8c0-1739a6a7d3b2",
+		"name": "SOA_Lab1",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "2316338"
+	},
+	"item": [
+		{
+			"name": "Personnel",
+			"item": [
+				{
+					"name": "Get All Personnel",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{baseUrl}}/personnel",
+							"host": [
+								"{{baseUrl}}"
+							],
+							"path": [
+								"personnel"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Get Personnel by ID",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{baseUrl}}/personnel/user1",
+							"host": [
+								"{{baseUrl}}"
+							],
+							"path": [
+								"personnel",
+								"user1"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Create Personnel",
+					"request": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "Content-Type",
+								"value": "application/json"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"userId\": \"user3\",\n    \"name\": \"New User\",\n    \"role\": \"student\"\n}"
+						},
+						"url": {
+							"raw": "{{baseUrl}}/personnel",
+							"host": [
+								"{{baseUrl}}"
+							],
+							"path": [
+								"personnel"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Update Personnel",
+					"request": {
+						"method": "PUT",
+						"header": [
+							{
+								"key": "Content-Type",
+								"value": "application/json"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"name\": \"Updated User Name\",\n    \"role\": \"researcher\"\n}"
+						},
+						"url": {
+							"raw": "{{baseUrl}}/personnel/user3",
+							"host": [
+								"{{baseUrl}}"
+							],
+							"path": [
+								"personnel",
+								"user3"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Delete Personnel",
+					"request": {
+						"method": "DELETE",
+						"header": [],
+						"url": {
+							"raw": "{{baseUrl}}/personnel/user3",
+							"host": [
+								"{{baseUrl}}"
+							],
+							"path": [
+								"personnel",
+								"user3"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "Materials",
+			"item": [
+				{
+					"name": "Get All Materials",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{baseUrl}}/materials",
+							"host": [
+								"{{baseUrl}}"
+							],
+							"path": [
+								"materials"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Get Material by ID",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{baseUrl}}/materials/1",
+							"host": [
+								"{{baseUrl}}"
+							],
+							"path": [
+								"materials",
+								"1"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Create Material",
+					"request": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "Content-Type",
+								"value": "application/json"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"name\": \"New Material\",\n    \"description\": \"A new material for testing\",\n    \"total_quantity\": 100,\n    \"available_quantity\": 100\n}"
+						},
+						"url": {
+							"raw": "{{baseUrl}}/materials",
+							"host": [
+								"{{baseUrl}}"
+							],
+							"path": [
+								"materials"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Update Material",
+					"request": {
+						"method": "PUT",
+						"header": [
+							{
+								"key": "Content-Type",
+								"value": "application/json"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"description\": \"An updated description\"\n}"
+						},
+						"url": {
+							"raw": "{{baseUrl}}/materials/1",
+							"host": [
+								"{{baseUrl}}"
+							],
+							"path": [
+								"materials",
+								"1"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Delete Material",
+					"request": {
+						"method": "DELETE",
+						"header": [],
+						"url": {
+							"raw": "{{baseUrl}}/materials/1",
+							"host": [
+								"{{baseUrl}}"
+							],
+							"path": [
+								"materials",
+								"1"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "Borrows",
+			"item": [
+				{
+					"name": "Get All Borrows",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{baseUrl}}/borrows",
+							"host": [
+								"{{baseUrl}}"
+							],
+							"path": [
+								"borrows"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Get Borrow by ID",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{baseUrl}}/borrows/1",
+							"host": [
+								"{{baseUrl}}"
+							],
+							"path": [
+								"borrows",
+								"1"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Create Borrow",
+					"request": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "Content-Type",
+								"value": "application/json"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"user_id\": \"user1\",\n    \"material_id\": 1,\n    \"due_date\": \"2025-12-31T23:59:59\"\n}"
+						},
+						"url": {
+							"raw": "{{baseUrl}}/borrows",
+							"host": [
+								"{{baseUrl}}"
+							],
+							"path": [
+								"borrows"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Update Borrow (Return)",
+					"request": {
+						"method": "PUT",
+						"header": [
+							{
+								"key": "Content-Type",
+								"value": "application/json"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"status\": \"returned\"\n}"
+						},
+						"url": {
+							"raw": "{{baseUrl}}/borrows/1",
+							"host": [
+								"{{baseUrl}}"
+							],
+							"path": [
+								"borrows",
+								"1"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		}
+	],
+	"variable": [
+		{
+			"key": "baseUrl",
+			"value": "http://127.0.0.1:8080"
+		}
+	]
+}
